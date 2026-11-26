@@ -1,6 +1,6 @@
 import { Mail, MapPin, Calendar, User, FileText, ArrowRight, } from 'lucide-react'
 import { GithubIcon, LinkedinIcon, FacebookIcon } from '../components/ui/SocialIcons.jsx'
-import profilePic from '../assets/profilepic2.png';
+import profilePic from '../assets/profilepic.jpg';
 
 function Hero() {
     return(

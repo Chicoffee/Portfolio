@@ -1,11 +1,12 @@
-import holohub from '../assets/holo-hub.png';
+import echoline from '../assets/Echoline.png'
 
 export const wipProjects = [
     {
-    title: "Holodori Hub",
-    image: holohub,
+    title: "Echoline",
+    image: echoline,
     highlight: ["Featured", "Work in Progress"],
-    description: "A community hub for Hololive Dreams players to browse and explore game assets like chibis, gacha banners, cards, songs, and costumes, all in one organized, searchable place. Beyond the database, it's a social space where players can post, share, and discuss the game together.",
-    stack: ["Next.js", "Tailwind CSS", "Supabase"],
+    description: "An online pilot service shop for Wuthering Waves players. Browse priced services, build your own list, get a receipt, and share it with your pilot.",
+    stack: ["Next.js", "Tailwind CSS", "HTML2CANVAS"],
+    demo: "https://echoline-kohi.vercel.app/",
   },
 ]
