@@ -53,7 +53,7 @@ function wipProject() {
                 {wipProj.demo && (
                   <a href={wipProj.demo} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-blue-800 hover:bg-blue-900 transition-colors rounded-md px-4 py-2 text-sm font-semibold text-white">
                     <Globe size={16}/>
-                    Live Demo
+                    APK Release
                   </a>
                 )}
               </div>

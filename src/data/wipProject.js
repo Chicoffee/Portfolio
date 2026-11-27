@@ -1,12 +1,13 @@
-import echoline from '../assets/Echoline.png'
+import fitora from '../assets/fitora.png'
 
 export const wipProjects = [
     {
-    title: "Echoline",
-    image: echoline,
-    highlight: ["Featured", "Work in Progress"],
-    description: "An online pilot service shop for Wuthering Waves players. Browse priced services, build your own list, get a receipt, and share it with your pilot.",
-    stack: ["Next.js", "Tailwind CSS", "HTML2CANVAS"],
-    demo: "https://echoline-kohi.vercel.app/",
+    title: "Fitora",
+    image: fitora,
+    highlight: ["Featured", "Research System Project", "Android App"],
+    description: "Fitora is an academic mobile application project currently presented as a development prototype. The project explores clothing rental management through mobile-based reservations, inventory management, and QR-code transaction verification.",
+    stack: ["React Native", "Expo SDK 58", "Expo Router", "Typescript", "NativeWind (Tailwind CSS)", "Supabase (Postgres, Auth, Storage"],
+    github: "https://github.com/Chicoffee/fitora",
+    demo: "https://github.com/Chicoffee/fitora/releases/tag/v0.3.0",
   },
 ]

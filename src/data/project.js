@@ -2,24 +2,34 @@ import weddingInvitation from '../assets/wedding-invitation.png';
 import chatbotPrototype from '../assets/chatbot-prototype.png';
 import modifiedGame from '../assets/2048-modified.png';
 import portfolio from '../assets/portfolio.png';
+import echoline from '../assets/Echoline.png'
 
 export const projects = [
+  {
+    title: "Echoline",
+    image: echoline,
+    highlight: ["Featured", "Work in Progress"],
+    description: "An online pilot service shop for Wuthering Waves players. Browse priced services, build your own list, get a receipt, and share it with your pilot.",
+    stack: ["React", "Tailwind CSS", "HTML2CANVAS"],
+    demo: "https://echoline-kohi.vercel.app/",
+  },
+  {
+      title: "Wedding Invitation",
+      image: weddingInvitation,
+      description: "A digital wedding invitation website for couples to share their special day with family and friends — featuring their love story, event details, entourage, and an RSVP system.",
+      stack: ["HTML", "CSS", "Javascript"],
+      github: "https://github.com/Chicoffee/wedding-invitation",
+      demo: "https://arwinandjen-wedding.vercel.app/",
+  },
   {
     title: "Modified 2048 Game",
     image: modifiedGame,
     description: "Friend 2048 is a fun and personalized twist on the classic 2048 puzzle game. Instead of merging numbered tiles, players combine pictures of their friends to unlock new faces and progress toward the final image.",
-    stack: ["HTML", "CSS", "Javascript", "Firebase"],
+    stack: ["HTML", "CSS", "Javascript"],
     github: "https://github.com/Chicoffee/js-game-ict",
     demo: "https://chicoffee.github.io/js-game-ict/",
   },
-  {
-    title: "Wedding Invitation",
-    image: weddingInvitation,
-    description: "A digital wedding invitation website for couples to share their special day with family and friends — featuring their love story, event details, entourage, and an RSVP system.",
-    stack: ["HTML", "CSS", "Javascript"],
-    github: "https://github.com/Chicoffee/wedding-invitation",
-    demo: "https://arwinandjen-wedding.vercel.app/",
-  },
+  
   {
     title: "Chatbot Prototype",
     image: chatbotPrototype,
@@ -35,10 +45,5 @@ export const projects = [
     stack: ["React", "Tailwind CSS"],
     github: "https://github.com/Chicoffee/Portfolio",
     demo: "https://devkohi.vercel.app/",
-  },
-  {
-    title: "Holodori Hub",
-    description: "To be release",
-    stack: ["Next.js", "Tailwind CSS", "Supabase"],
   },
 ]

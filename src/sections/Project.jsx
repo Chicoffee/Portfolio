@@ -19,7 +19,11 @@ function Project() {
             {/* Porject Card */}
 
             {visibleProjects.map((project,i) => (
-              <div key={i} className="flex flex-col rounded-2xl border border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-gray-900 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-black/40">
+              <div
+                key={i}
+                className={`flex-col rounded-2xl border border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-gray-900 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-black/40 ${
+                i >= 2 ? 'hidden sm:flex' : 'flex'
+              }`}>
 
                 {/* Project Image */}
                 <div className="h-48 w-full overflow-hidden bg-gray-950 rounded-md">
