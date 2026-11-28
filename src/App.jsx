@@ -39,8 +39,8 @@ function App() {
       <Navbar darkMode={darkMode} setDarkMode={setDarkMode}/>
       <Hero/>
       <WipProject/>
-      <About/>
       <Project/>
+      <About/>
       <Contact/>
       <Footer/>
     </div>
