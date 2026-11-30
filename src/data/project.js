@@ -3,15 +3,23 @@ import chatbotPrototype from '../assets/chatbot-prototype.png';
 import modifiedGame from '../assets/2048-modified.png';
 import portfolio from '../assets/portfolio.png';
 import echoline from '../assets/Echoline.png'
+import OpenWhen from '../assets/OpenWhen.png'
 
 export const projects = [
   {
     title: "Echoline",
     image: echoline,
-    highlight: ["Featured", "Work in Progress"],
     description: "An online pilot service shop for Wuthering Waves players. Browse priced services, build your own list, get a receipt, and share it with your pilot.",
-    stack: ["React", "Tailwind CSS", "HTML2CANVAS"],
+    stack: ["React", "Javascript", "Tailwind CSS", "HTML2CANVAS"],
     demo: "https://echoline-kohi.vercel.app/",
+  },
+  {
+    title: "Open When",
+    image: OpenWhen,
+    description: "Open When is an anonymous letter-sharing website where users can write and publish messages intended for people experiencing a particular emotion, situation, or moment in life.",
+    stack: ["React", "Tailwind CSS", "Typescript", "Supabase (Postgres, Auth, Storage)"],
+    github: "https://github.com/Chicoffee/open-when",
+    demo: "https://read-openwhen.vercel.app/",
   },
   {
       title: "Wedding Invitation",
