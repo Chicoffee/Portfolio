@@ -11,6 +11,7 @@ export const projects = [
     image: echoline,
     description: "An online pilot service shop for Wuthering Waves players. Browse priced services, build your own list, get a receipt, and share it with your pilot.",
     stack: ["React", "Javascript", "Tailwind CSS", "HTML2CANVAS"],
+    github: "https://github.com/Chicoffee/Echoline",
     demo: "https://echoline-kohi.vercel.app/",
   },
   {

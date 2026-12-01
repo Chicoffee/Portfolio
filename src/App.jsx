@@ -1,27 +1,19 @@
-import zuittcert from './assets/zuittcert.png'
-import Navbar from './components/layout/Navbar.jsx'
-import Hero from './sections/Hero.jsx'
-import WipProject from './sections/wipProject.jsx'
-import Project from './sections/Project.jsx'
-import Contact from './sections/Contact.jsx'
-import Footer from './components/layout/Footer.jsx'
-import { projects } from './data/project.js'
-import About from './sections/About.jsx'
-import { techStack } from './data/techStack.js'
-import { entries } from './data/CareerEntries.js'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import ScrollToTop from './components/layout/ScrollToTop.jsx'
+import Home from './pages/Home.jsx'
+import ProjectList from './pages/ProjectList.jsx'
+import NotFound from './pages/NotFound.jsx'
 
 function App() {
   return (
-    <div className="min-h-screen bg-gray-950 text-white">
-
-      <Navbar/>
-      <Hero/>
-      <WipProject/>
-      <Project/>
-      <About/>
-      <Contact/>
-      <Footer/>
-    </div>
+    <BrowserRouter>
+      <ScrollToTop/>
+      <Routes>
+        <Route path="/" element={<Home/>}/>
+        <Route path="/projectlist" element={<ProjectList/>}/>
+        <Route path="*" element={<NotFound/>}/>
+      </Routes>
+    </BrowserRouter>
   );
 }
 

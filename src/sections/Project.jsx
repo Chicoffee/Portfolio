@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { GithubIcon} from '../components/ui/SocialIcons'
 import { MoveRight, Globe } from 'lucide-react'
 import { projects } from '../data/project'
@@ -73,12 +74,13 @@ function Project() {
 
         {/* Show all button */}
         {projects.length > 4 && (
-          <button
+          <Link
+            to="/projectlist"
             className="group flex items-center gap-2 border border-gray-300 dark:border-gray-700 hover:border-gray-500 dark:hover:border-gray-500 rounded-md px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200 transition-all duration-300 hover:-translate-y-2 cursor-pointer"
           >
             View all projects
             <MoveRight size={16} className="duration-300 group-hover:translate-x-1"/>
-          </button>
+          </Link>
         )}
       </div>
     );

@@ -9,5 +9,6 @@ export const wipProjects = [
     stack: ["React Native", "Expo SDK 58", "Expo Router", "Typescript", "NativeWind (Tailwind CSS)", "Supabase (Postgres, Auth, Storage)"],
     github: "https://github.com/Chicoffee/fitora",
     demo: "https://github.com/Chicoffee/fitora/releases/tag/v0.3.0",
+    isApk: true,
   },
 ]
