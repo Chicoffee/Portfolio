@@ -3,10 +3,11 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 html {
+    color-scheme: dark;
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
 }
 
 html::-webkit-scrollbar {
-  display: none;              /* Chrome, Edge, Safari */
+  display: none;
 }

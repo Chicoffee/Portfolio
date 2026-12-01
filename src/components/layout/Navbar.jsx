@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Sun, Moon, Menu, X,} from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
-function Navbar({ darkMode, setDarkMode}) {
+function Navbar() {
  const [menuOpen, setMenuOpen] = useState(false);
 
  return(
@@ -20,14 +20,6 @@ function Navbar({ darkMode, setDarkMode}) {
               </ul>
               
               <div className="flex items-center gap-3">
-                {/* Dark mode toggle */}
-                <button
-                  onClick={() => setDarkMode(!darkMode)}
-                  aria-label="Toggle dark mode"
-                  className="flex items-center justify-center w-10 h-10 rounded-full border border-gray-300 dark:border-gray-600 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
-                >
-                  {darkMode ? <Sun size={20} /> : <Moon size={20} />}
-                </button>
 
                 {/* Mobile hamburger toggle */}
                 <button

@@ -6,22 +6,28 @@ function WipProject() {
   return (
     <div className="w-full flex flex-col items-center justify-center gap-16 p-8">
       <div className="w-full max-w-5xl">
-        <h1 className="text-2xl font-extrabold dark:text-white mb-2">Featured  Project</h1>
+        <h1 className="text-2xl font-extrabold dark:text-white mb-2">Featured Project</h1>
         <p className="text-gray-500 dark:text-gray-400 mb-8">A highlight of what I've been building lately.</p>
 
-        <div className="flex flex-wrap justify-center gap-6">
+        <div className="flex flex-col gap-6">
           {wipProjects.map((wipProj, i) => (
             <div
               key={i}
-              className="relative flex flex-col w-full sm:w-[calc(50%-0.75rem)] rounded-2xl border border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-gray-900 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-black/40"
+              className="relative flex flex-col md:flex-row w-full rounded-2xl border border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-gray-900 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-black/40"
             >
               {/* Image */}
-              <div className="h-48 w-full overflow-hidden bg-gray-950">
-                <img src={wipProj.image} alt={wipProj.title} className="w-full h-full object-cover" />
+              <div className="p-3 md:w-2/5 shrink-0">
+                <div className="h-48 md:h-full w-full overflow-hidden rounded-xl bg-white">
+                  <img
+                    src={wipProj.image}
+                    alt={wipProj.title}
+                    className="w-full h-full object-contain p-4"
+                  />
+                </div>
               </div>
 
               {/* Context */}
-              <div className="flex flex-col flex-1 p-5">
+              <div className="flex flex-col flex-1 p-5 md:p-8">
                 <h3 className="font-bold text-lg text-gray-900 dark:text-white mb-2">
                   {wipProj.title}
                 </h3>

@@ -26,9 +26,12 @@ function Project() {
               }`}>
 
                 {/* Project Image */}
-                <div className="h-48 w-full overflow-hidden bg-gray-950 rounded-md">
-                  <img src={project.image} alt={project.title} className="w-full h-full object-cover"/>
+                <div className="w-full p-3 pb-0">
+                  <div className="h-44 w-full overflow-hidden bg-gray-950 rounded-xl">
+                    <img src={project.image} alt={project.title} className="w-full h-full object-cover"/>
+                  </div>
                 </div>
+                
 
                 {/* Project Context */}
                 <div className="flex flex-col flex-1 p-5">
